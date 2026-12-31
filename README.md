@@ -43,10 +43,12 @@ Mevcut kurulumda sadece `index.html` dosyasını güncelleyin. Ek bir sunucu vey
 
 Brüt m², ortak alanlar ve varsa kat boşlukları dahil toplam yapı inşaat alanıdır. Açık alan hariç net m² tercih edilir. Cetveldeki ham sayılar korunur ve iki basamakla gösterilir. Mimarın yazdığı toplamlarla karşılaştırma iki ondalık basamakta yapılır.
 
-Okuyucu, örneklerdeki D.NO / TOPLAM, METREKARE CETVELİ ve metin içeren mahal listesi düzenlerine göre tasarlandı. Her mimari tablo düzeni desteklenmez. Taranmış PDF, parola korumalı belge veya bazı eski XLS türlerinde dosyayı düzenlenebilir XLSX olarak tekrar kaydedin. Excel formüllerinin kayıtlı sonuçları kullanılır. Formül sonuçları eksikse Excel’de hesaplatıp kaydedin. Tek dosya sınırı 25 MB, PDF sınırı 40 sayfa, seçim başına en fazla 10.000 bölümdür.
+Okuyucu, örneklerdeki D.NO / TOPLAM, METREKARE CETVELİ ve metin içeren mahal listesi düzenlerine göre tasarlandı. Her mimari tablo düzeni desteklenmez. Desteklenmeyen tarama, parola korumalı belge veya bazı eski XLS türlerinde dosyayı düzenlenebilir XLSX olarak tekrar kaydedin. Excel formüllerinin kayıtlı sonuçları kullanılır. Formül sonuçları eksikse Excel’de hesaplatıp kaydedin. PDF için dosya sınırı 100 MB, Excel için 25 MB, PDF sınırı 40 sayfa, seçim başına en fazla 10.000 bölümdür.
 
 ## Bileşenler
 
 PDF.js 5.6.205 (Mozilla Foundation) çekirdeği ve işleyicisi orijinal haliyle sıkıştırılarak HTML içine dahil edildi. Apache 2.0 lisansı HTML dosyasının içindeki pdfLicense öğesinde yer alır. Örnek mükellef belgeleri pakete dahil edilmemiştir.
 
 PDF’de net m² eksikse uygulama uyarı gösterir. Eksik hücreler boş kalır. Tüm net alanlar girilince Excel net toplamı hesaplar. Brüt alan toplamı farklıysa indirmeden önce satırları kontrol edip onaylayın.
+
+Tarama desteği, yan yana iki bloklu A3 konut cetvelinin örnek düzeniyle sınırlıdır. Sayfanın tek görsel olması, dikey yönde ve yaklaşık 300 dpi çözünürlükte olması gerekir. Okuyucu solda A, sağda B blok ve konut türü varsayar. Başlıkları otomatik tanımaz. Rakamlar tarayıcıda yerel olarak tanınır. İndirmeden önce tüm değerleri, blok adlarını ve türleri asıl belgeyle karşılaştırın.
