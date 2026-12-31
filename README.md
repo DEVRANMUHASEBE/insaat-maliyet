@@ -26,7 +26,7 @@ python -m streamlit run app.py
 ## Kullanım
 
 - Örnek olarak A, B ve C blokları için 36, 32 ve 2 bölüm gelir. Her projede değerleri değiştirebilirsiniz.
-- Her blokta numaralandırma 1’den başlar. Bloksuz projede tek blok seçip blok adını silin. Farklı türler içeren bloklarda Karma seçin.
+- Her blokta numaralandırma 1’den başlar. Tek binada ad alanı varsayılan olarak gizlenir. İsterseniz “Tek binada blok adı göster” seçeneğini işaretleyin. Blok adları A sütununda birleştirilip ortalanır. B–Q sütunlarındaki tabloyu bloklar arasında sıralamayın. Satır eklediğinizde blok sınırlarını kontrol edin. Farklı türler içeren bloklarda Karma seçin.
 - **Excel’i indir** düğmesi her seferinde yeni bir şablon üretir. Var olan dolu dosyayı güncellemez.
 - Toplam maliyeti, brüt ve net alanları, arsa sahibi payını ve satış bilgilerini Excel’de doldurun. Paylar brüt alandan hesaplanır. Arsa faturası için her bölümün arsa maliyetine %10 eklenir, sonra en yakın 100 TL’ye yuvarlanır.
 - İnternetsiz kullanım için `index.html` dosyasını bilgisayara indirip tarayıcıda açın.
