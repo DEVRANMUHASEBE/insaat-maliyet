@@ -30,3 +30,21 @@ python -m streamlit run app.py
 - **Excel’i indir** düğmesi her seferinde yeni bir şablon üretir. Var olan dolu dosyayı güncellemez.
 - Toplam maliyeti, brüt ve net alanları, arsa sahibi payını ve satış bilgilerini Excel’de doldurun. Paylar brüt alandan hesaplanır. Arsa faturası için her bölümün arsa maliyetine %10 eklenir, sonra en yakın 100 TL’ye yuvarlanır.
 - İnternetsiz kullanım için `index.html` dosyasını bilgisayara indirip tarayıcıda açın.
+
+## M² cetveli ile otomatik hesap
+
+Mevcut kurulumda sadece `index.html` dosyasını güncelleyin. Ek bir sunucu veya API anahtarı gerekmez. Güncel Chrome veya Edge kullanın.
+
+1. **M² cetveli ile otomatik hesap** düğmesine basın. Aynı projeye ait dosyaları tek seçimde ekleyin. Tek Excel’deki bloklar da ayrı okunabilir.
+2. Dosya adı veya cetvel başlığından alınan ada/parsel bilgisini kontrol edin. Birden fazla proje algılanırsa listeden seçip ayrı ayrı indirin. Proje kodu bulunmayan farklı projeleri birlikte yüklemeyin.
+3. Önizlemede blok, bölüm no, tür, brüt ve net alanı kontrol edin. Aynı bloktaki tekrarlı numaraları düzeltin. TİCARET gibi belirsiz türleri kendiniz seçin.
+4. Açık alan hariç ibaresi yoksa balkonların net alana dahil olmadığını mimardan doğrulayın. Toplamlar farklıysa önce hatalı satırları düzeltin. Kontrol edilmeden onay vermeyin.
+5. **Maliyet Excel’ini indir** düğmesine basın. Maliyet ve arsa sahibi oranlarını Excel’de doldurun. Cetveldeki tapu arsa payı, arsa sahibi ile müteahhit arasındaki paylaşım oranı olarak kullanılmaz.
+
+Brüt m², ortak alanlar ve varsa kat boşlukları dahil toplam yapı inşaat alanıdır. Açık alan hariç net m² tercih edilir. Cetveldeki ham sayılar korunur ve iki basamakla gösterilir. Mimarın yazdığı toplamlarla karşılaştırma iki ondalık basamakta yapılır.
+
+Okuyucu, örneklerdeki D.NO / TOPLAM, METREKARE CETVELİ ve metin içeren mahal listesi düzenlerine göre tasarlandı. Her mimari tablo düzeni desteklenmez. Taranmış PDF, parola korumalı belge veya bazı eski XLS türlerinde dosyayı düzenlenebilir XLSX olarak tekrar kaydedin. Excel formüllerinin kayıtlı sonuçları kullanılır. Formül sonuçları eksikse Excel’de hesaplatıp kaydedin. Tek dosya sınırı 25 MB, PDF sınırı 40 sayfa, seçim başına en fazla 10.000 bölümdür.
+
+## Bileşenler
+
+PDF.js 5.6.205 (Mozilla Foundation) çekirdeği ve işleyicisi orijinal haliyle sıkıştırılarak HTML içine dahil edildi. Apache 2.0 lisansı HTML dosyasının içindeki pdfLicense öğesinde yer alır. Örnek mükellef belgeleri pakete dahil edilmemiştir.
