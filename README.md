@@ -48,3 +48,5 @@ Okuyucu, örneklerdeki D.NO / TOPLAM, METREKARE CETVELİ ve metin içeren mahal 
 ## Bileşenler
 
 PDF.js 5.6.205 (Mozilla Foundation) çekirdeği ve işleyicisi orijinal haliyle sıkıştırılarak HTML içine dahil edildi. Apache 2.0 lisansı HTML dosyasının içindeki pdfLicense öğesinde yer alır. Örnek mükellef belgeleri pakete dahil edilmemiştir.
+
+PDF’de net m² eksikse uygulama uyarı gösterir. Eksik hücreler boş kalır. Tüm net alanlar girilince Excel net toplamı hesaplar. Brüt alan toplamı farklıysa indirmeden önce satırları kontrol edip onaylayın.
